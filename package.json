@@ -5,7 +5,7 @@
   "dependencies": {
     "esm": "3.2.25",
     "polka": "0.5.2",
-    "ua-parser-js": "0.7.21"
+    "ua-parser-js": "0.7.42"
   },
   "volta": {
     "node": "12.16.1",
